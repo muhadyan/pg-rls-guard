@@ -107,7 +107,7 @@ This MIT starter covers request middleware, transaction-local `set_config`, and 
   - `pkg/worker`: HMAC-SHA256 signed async job envelope for safe `tenant_id` propagation plus append-only `audit_events` RLS migration.
   - `pkg/rlstest`: cross-tenant isolation test harness verifying fail-closed reads, forged `INSERT`/`UPDATE` rejection, pool resets, and `pg_policies` state.
   - Production runbook, commercial license, and GitHub Actions workflow template.
-  - Checkout link: published at launch (check repository releases or contact via `adyan.admos.id`).
+  - **Get pg-rls-guard Pro Kit ($59 launch on Polar.sh):** https://buy.polar.sh/polar_cl_20Iugd3gfirqWTXrMOzCfRO5VmJYSAclRAVQu2FQZqj
 - **Fixed-scope 48-hour Postgres RLS Rescue Sprint ($500-$750)** if you already have a live SaaS or AI-built app leaking tenant rows or running slow queries and want a senior backend engineer to ship the PR directly: https://adyan.admos.id/en/rescue/
 
 ## License
